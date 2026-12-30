@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0d">
+<meta name="description" content="Taxian — developer building systems, tools and experiences.">
+<title>Taxian — Developer & Builder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090a0d;--panel:#111318;--panel2:#151820;--line:#252933;--muted:#8e95a3;--text:#f1f3f5;--accent:#b8f36b;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font-family:"DM Mono",monospace}.muted{color:var(--muted)}.eyebrow{font:12px "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}.topbar{position:sticky;top:0;z-index:20;background:#090a0de8;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff0d}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:-.05em;font-size:20px}.mark{width:32px;height:32px;border-radius:10px;background:var(--accent);color:#10130b;display:grid;place-items:center;font-weight:900;font-size:15px}.links{display:flex;gap:30px;color:#aeb4c0;font-size:13px}.links a:hover{color:var(--accent)}.nav-cta,.button{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:11px 17px;font-size:13px;font-weight:700;transition:.2s}.nav-cta:hover,.button.secondary:hover{border-color:var(--accent);color:var(--accent)}.button.primary{background:var(--accent);color:#10130b;border-color:var(--accent)}.button.primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px #b8f36b25}.hero{padding:112px 0 96px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,#b8f36b12,transparent 66%);right:-220px;top:-300px;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:70px;align-items:end;position:relative}.availability{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:#c0c6cf;font:11px "DM Mono",monospace;margin-bottom:28px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}h1{font-size:clamp(54px,8vw,100px);line-height:.98;letter-spacing:-.085em;margin:0 0 28px;font-weight:800}h1 span{color:var(--accent)}.hero-copy{font-size:17px;color:#aab1bd;max-width:560px;line-height:1.8}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.hero-side{border-left:1px solid var(--line);padding:8px 0 8px 30px}.hero-side .label{font:11px "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px}.hero-side p{font-size:14px;color:#b9c0ca;margin:0 0 26px}.hero-side .stack{display:flex;flex-wrap:wrap;gap:8px}.pill{font:11px "DM Mono",monospace;border:1px solid var(--line);border-radius:6px;padding:7px 9px;color:#c6ccd5}.section{padding:92px 0;border-top:1px solid #ffffff0c}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;margin:8px 0 0}.section-head p{max-width:360px;color:var(--muted);font-size:13px;margin:0}.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}.project:hover{transform:translateY(-4px);border-color:#52613f}.project-media{height:230px;background:#151a20;position:relative;overflow:hidden}.project-media img,.project-media video{width:100%;height:100%;object-fit:cover;display:block;opacity:.82;transition:.4s}.project:hover .project-media img{transform:scale(1.035);opacity:1}.project-media .media-tag{position:absolute;top:14px;left:14px;background:#090a0dcc;border:1px solid #ffffff20;border-radius:6px;padding:6px 9px;font:10px "DM Mono",monospace}.project-body{padding:22px}.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.project h3{font-size:21px;letter-spacing:-.04em;margin:0}.project-body p{color:var(--muted);font-size:13px;max-width:520px;margin:10px 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font:10px "DM Mono",monospace;color:#b8c0cc;background:#1a1e26;padding:6px 8px;border-radius:5px}.arrow{color:var(--accent);font-size:20px}.library{background:linear-gradient(180deg,#0b0d11,#0e1116);border:1px solid var(--line);border-radius:18px;overflow:hidden}.library-top{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:18px}.library-top p{font-size:13px;color:var(--muted);margin:4px 0 0}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{border:1px solid var(--line);background:transparent;color:#aeb5c0;padding:8px 12px;border-radius:7px;font:11px "DM Mono",monospace;cursor:pointer}.tab.active,.tab:hover{background:var(--accent);color:#10130b;border-color:var(--accent)}.code-layout{display:grid;grid-template-columns:260px 1fr;min-height:320px}.code-list{padding:14px;border-right:1px solid var(--line)}.code-item{display:block;width:100%;text-align:left;padding:12px;border:0;background:transparent;color:#9fa7b4;border-radius:8px;cursor:pointer;font-size:12px}.code-item strong{display:block;color:#e2e6eb;font-size:13px;margin-bottom:3px}.code-item.active,.code-item:hover{background:#1a2028}.code-view{min-width:0}.code-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);font:11px "DM Mono",monospace;color:#9ca5b2}.copy{background:transparent;border:1px solid var(--line);border-radius:6px;color:#cbd1da;padding:7px 10px;font:10px "DM Mono",monospace;cursor:pointer}.copy:hover{border-color:var(--accent);color:var(--accent)}pre{margin:0;padding:24px;overflow:auto;min-height:245px;color:#d8e0e8;font:12px/1.85 "DM Mono",monospace;white-space:pre}.code-note{padding:0 24px 20px;color:var(--muted);font-size:12px}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.about-grid h2{font-size:42px;letter-spacing:-.07em;line-height:1.05;margin:10px 0}.about-copy{color:#aeb5c0;font-size:15px;line-height:1.9;max-width:680px}.about-copy p{margin:0 0 16px}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.value{padding:17px;border:1px solid var(--line);border-radius:10px}.value strong{display:block;font-size:13px;margin-bottom:5px}.value span{color:var(--muted);font-size:11px}.contact{padding:52px;border:1px solid #39452e;border-radius:18px;background:radial-gradient(circle at 100% 0,#b8f36b12,transparent 40%),var(--panel)}.contact h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.07em;line-height:1.05;margin:10px 0 14px}.contact p{color:var(--muted);font-size:14px;margin:0 0 26px}.footer{padding:28px 0;color:#747c89;font:11px "DM Mono",monospace}.footer-row{display:flex;justify-content:space-between;gap:16px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:38px}.hero{padding:80px 0 68px}.hero-side{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.links{display:none}.section{padding:68px 0}.work-grid{grid-template-columns:1fr}.library-top{align-items:flex-start;flex-direction:column}.code-layout{grid-template-columns:1fr}.code-list{display:flex;overflow:auto;border-right:0;border-bottom:1px solid var(--line);gap:5px}.code-item{min-width:150px}.values{grid-template-columns:1fr}.contact{padding:30px}.project-media{height:200px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#"><span class="mark">T.</span>taxian<span class="muted" style="font-weight:500">/dev</span></a><nav class="links"><a href="#work">Work</a><a href="#library">Code library</a><a href="#about">About</a></nav><a class="nav-cta" href="#contact">Get in touch <span style="color:var(--accent)">↗</span></a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="availability"><span class="dot"></span> BUILDING SYSTEMS & DIGITAL EXPERIENCES</div><div class="eyebrow">Developer · Builder · Creator</div><h1>Turning ideas<br>into <span>systems.</span></h1><p class="hero-copy">I build games, tools and software with a focus on clean architecture, thoughtful interfaces and code that scales.</p><div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="button secondary" href="#library">Browse code library</a></div></div><aside class="hero-side"><div class="label">What I work with</div><p>From Roblox systems to desktop software and web experiences.</p><div class="stack"><span class="pill">Luau</span><span class="pill">C#</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">Java</span><span class="pill">Roblox Studio</span></div></aside></div></section>
+<section class="section" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected work / 01</div><h2>Things I've built.</h2></div><p>A few projects across game development, frameworks and software.</p></div><div class="work-grid">
+<article class="project reveal"><div class="project-media"><img src="https://raw.githubusercontent.com/VyTaxian/webstie2/4778c039d12fd2c863d5e7b9d1508d9f50b4e375/webstie2-repo-files/assets/posters/gameplay-showcase.jpg" alt="Roblox gameplay showcase" loading="lazy"><span class="media-tag">GAME DEVELOPMENT</span></div><div class="project-body"><div class="project-top"><h3>Roblox experiences</h3><span class="arrow">↗</span></div><p>Gameplay systems, interfaces and supporting tools built around maintainable architecture.</p><div class="tags"><span>Luau</span><span>Roblox Studio</span><span>UI systems</span></div></div></article>
+<article class="project reveal"><div class="project-media"><img src="https://raw.githubusercontent.com/VyTaxian/webstie2/4778c039d12fd2c863d5e7b9d1508d9f50b4e375/webstie2-repo-files/assets/posters/gameplay-showcase-2.jpg" alt="Game development project preview" loading="lazy"><span class="media-tag">FRAMEWORK</span></div><div class="project-body"><div class="project-top"><h3>Tax Framework</h3><span class="arrow">↗</span></div><p>A lightweight Luau framework for structured services, controllers and shared utilities.</p><div class="tags"><span>Luau</span><span>Services</span><span>Controllers</span></div></div></article>
+<article class="project reveal"><div class="project-media" style="display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#27351e,#11151a 65%)"><div style="font:500 46px 'DM Mono';color:var(--accent);letter-spacing:-.1em">A.</div><span class="media-tag">SOFTWARE</span></div><div class="project-body"><div class="project-top"><h3>AUCTORITAS AI</h3><span class="arrow">↗</span></div><p>A coding-focused AI workspace concept built around flexible models and developer workflows.</p><div class="tags"><span>Python</span><span>AI</span><span>Desktop</span></div></div></article>
+<article class="project reveal"><div class="project-media"><video controls preload="none" poster="https://raw.githubusercontent.com/VyTaxian/webstie2/4778c039d12fd2c863d5e7b9d1508d9f50b4e375/webstie2-repo-files/assets/posters/gameplay-showcase.jpg"><source src="https://raw.githubusercontent.com/VyTaxian/webstie2/4778c039d12fd2c863d5e7b9d1508d9f50b4e375/webstie2-repo-files/assets/videos/gameplay-showcase-2.mp4" type="video/mp4"></video><span class="media-tag">VIDEO SHOWCASE</span></div><div class="project-body"><div class="project-top"><h3>Gameplay showcase</h3><span class="arrow">↗</span></div><p>A look at in-game work and development in action.</p><div class="tags"><span>Showcase</span><span>Gameplay</span></div></div></article>
+</div></div></section>
+<section class="section" id="library"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Code library / 02</div><h2>Useful code. No filler.</h2></div><p>Small, focused examples across the languages I work with.</p></div><div class="library reveal"><div class="library-top"><div><strong>Snippet collection</strong><p>Choose a language, then open a snippet.</p></div><div class="tabs" id="languageTabs"><button class="tab active" data-lang="luau">Luau</button><button class="tab" data-lang="csharp">C#</button><button class="tab" data-lang="python">Python</button><button class="tab" data-lang="javascript">JavaScript</button><button class="tab" data-lang="java">Java</button></div></div><div class="code-layout"><div class="code-list" id="snippetList"></div><div class="code-view"><div class="code-head"><span id="fileName">TaxFramework.lua</span><button class="copy" id="copyCode">COPY CODE</button></div><pre><code id="codeOutput"></code></pre><div class="code-note" id="codeDescription">A minimal service registration pattern using Tax Framework conventions.</div></div></div></div></div></section>
+<section class="section" id="about"><div class="wrap about-grid"><div><div class="eyebrow">A little about me / 03</div><h2>Built with<br>purpose.</h2></div><div class="about-copy"><p>I'm Taxian — a developer interested in building systems that are useful, well-structured and enjoyable to use.</p><p>My work spans Roblox development, custom frameworks and general-purpose software. I care about the details: architecture, performance and the experience around the code.</p><div class="values"><div class="value"><strong>Clean architecture</strong><span>Organised, maintainable systems.</span></div><div class="value"><strong>Practical design</strong><span>Interfaces that stay out of the way.</span></div><div class="value"><strong>Constant learning</strong><span>Exploring tools and technologies.</span></div></div></div></div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact reveal"><div class="eyebrow">Have something in mind?</div><h2>Let's build<br>something useful.</h2><p>For projects, questions or just to connect.</p><a class="button primary" href="https://github.com/VyTaxian" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><span>© <span id="year"></span> TAXIAN</span><span>DESIGNED & BUILT WITH INTENT.</span><a href="#">BACK TO TOP ↑</a></div></footer>
+<script>
+const snippets={
+luau:[
+{name:"Tax Framework · Service",file:"ExampleService.luau",desc:"A small service using the Tax Framework lifecycle.",code:`local Service = {}
+
+function Service:Init()
+    self.Players = game:GetService("Players")
+end
+
+function Service:Start()
+    self.Players.PlayerAdded:Connect(function(player)
+        print("Welcome", player.Name)
+    end)
+end
+
+return Service`},
+{name:"Tax Framework · Controller",file:"ExampleController.luau",desc:"Client-side controller structure.",code:`local Controller = {}
+
+function Controller:Init()
+    self.Player = game:GetService("Players").LocalPlayer
+end
+
+function Controller:Start()
+    print("Controller ready:", self.Player.Name)
+end
+
+return Controller`},
+{name:"Utility · Signal",file:"SignalUsage.luau",desc:"A simple event subscription pattern.",code:`local changed = Signal.new()
+
+local connection = changed:Connect(function(value)
+    print("Value changed:", value)
+end)
+
+changed:Fire("ready")
+connection:Disconnect()`}
+],
+csharp:[
+{name:"Async · HTTP request",file:"HttpClient.cs",desc:"An asynchronous request using the built-in HTTP client.",code:`using System.Net.Http;
+
+using var client = new HttpClient();
+var response = await client.GetAsync(
+    "https://example.com"
+);
+
+response.EnsureSuccessStatusCode();
+var content = await response.Content.ReadAsStringAsync();
+
+Console.WriteLine(content);`},
+{name:"Class · Data model",file:"PlayerProfile.cs",desc:"A compact typed model.",code:`public sealed class PlayerProfile
+{
+    public string Name { get; init; } = "";
+    public int Level { get; private set; }
+
+    public void AddLevel(int amount)
+    {
+        if (amount > 0)
+            Level += amount;
+    }
+}`}
+],
+python:[
+{name:"Data · Dataclass",file:"profile.py",desc:"A typed data model with a small helper.",code:`from dataclasses import dataclass
+
+@dataclass
+class Profile:
+    username: str
+    level: int = 1
+
+    def level_up(self, amount: int = 1) -> None:
+        if amount > 0:
+            self.level += amount
+
+profile = Profile("Taxian")
+profile.level_up()
+print(profile)`},
+{name:"Utility · JSON",file:"json_store.py",desc:"Read and write structured JSON data.",code:`import json
+from pathlib import Path
+
+path = Path("settings.json")
+
+def load_settings() -> dict:
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text())
+
+def save_settings(data: dict) -> None:
+    path.write_text(json.dumps(data, indent=2))`}
+],
+javascript:[
+{name:"Async · Fetch",file:"fetch.js",desc:"A clean async data request with error handling.",code:`async function getUser(id) {
+    const response = await fetch(`/api/users/${id}`);
+
+    if (!response.ok) {
+        throw new Error("Unable to load user");
+    }
+
+    return response.json();
+}
+
+const user = await getUser(1);
+console.log(user);`},
+{name:"Utility · Debounce",file:"debounce.js",desc:"Delay execution until input has settled.",code:`function debounce(callback, delay = 250) {
+    let timeout;
+
+    return (...args) => {
+        clearTimeout(timeout);
+        timeout = setTimeout(
+            () => callback(...args),
+            delay
+        );
+    };
+}`}
+],
+java:[
+{name:"Records · User",file:"User.java",desc:"A concise immutable data carrier.",code:`public record User(
+    String username,
+    int level
+) {
+    public User {
+        if (level < 1) {
+            throw new IllegalArgumentException(
+                "Level must be positive"
+            );
+        }
+    }
+}`},
+{name:"Collections · Filter",file:"UserFilter.java",desc:"Filter a collection using streams.",code:`import java.util.List;
+
+public class UserFilter {
+    public static List<String> activeUsers(
+        List<String> users
+    ) {
+        return users.stream()
+            .filter(name -> !name.isBlank())
+            .map(String::trim)
+            .toList();
+    }
+}`}
+]
+};
+let currentLanguage="luau",currentSnippet=0;
+const snippetList=document.getElementById("snippetList");
+const codeOutput=document.getElementById("codeOutput");
+function renderSnippets(){
+ const items=snippets[currentLanguage];
+ snippetList.innerHTML="";
+ items.forEach((item,index)=>{
+  const button=document.createElement("button");
+  button.className="code-item"+(index===currentSnippet?" active":"");
+  button.innerHTML="<strong>"+item.name+"</strong><span>"+item.file+"</span>";
+  button.addEventListener("click",()=>{currentSnippet=index;renderSnippets()});
+  snippetList.append(button);
+ });
+ const selected=items[currentSnippet];
+ document.getElementById("fileName").textContent=selected.file;
+ document.getElementById("codeDescription").textContent=selected.desc;
+ codeOutput.textContent=selected.code;
+}
+document.querySelectorAll(".tab").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".tab").forEach(tab=>tab.classList.remove("active"));
+ button.classList.add("active");currentLanguage=button.dataset.lang;currentSnippet=0;renderSnippets();
+}));
+document.getElementById("copyCode").addEventListener("click",async()=>{
+ const button=document.getElementById("copyCode");
+ try{await navigator.clipboard.writeText(codeOutput.textContent);button.textContent="COPIED";setTimeout(()=>button.textContent="COPY CODE",1400)}
+ catch{button.textContent="SELECT CODE"}
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+renderSnippets();
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
+</script>
+</body>
+</html>
